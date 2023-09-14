@@ -1,0 +1,1 @@
+랩 06: OpenID 커넥트, MSAL 및 .NET SDK를 사용하여 인증
