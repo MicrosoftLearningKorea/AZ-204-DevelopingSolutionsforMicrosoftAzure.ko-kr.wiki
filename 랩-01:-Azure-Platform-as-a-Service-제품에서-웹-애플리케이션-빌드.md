@@ -19,4 +19,10 @@
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/2d5681be-db03-45e6-9ef8-62b93d9cb3be)
 
+# 연습 2 - 작업 2 - 2번
+* 복사한 URL이 https인지 잘 확인 할 것.
+
+![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/88020757-c7d3-44f1-ac4b-0880f2dc5f3f)
+
+
 
