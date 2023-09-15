@@ -1,1 +1,22 @@
-랩 01: Azure Platform as a Service 제품에서 웹 애플리케이션 빌드
+# [랩 01: Azure Platform as a Service 제품에서 웹 애플리케이션 빌드](https://github.com/MicrosoftLearning/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/blob/main/Instructions/Labs/AZ-204_lab_01.md)
+
+# 지시사항
+* 클라우드셀
+* 미국동부지역으로 생성
+* 향후 필요한 리소스 그룹은 이미 만들어져 있으니,, 리소스 그룹 만드는것은 모두 무시해도 좋음. 기존에 생성된 것 사용할것
+![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/2a5bfa4b-1ead-4def-8382-4d9e4ec559f8)
+
+# 연습 1 - 작업 4
+* 이미지 맞지 않음
+* 설명과 이미지의 일부가 일치하지 않음.
+* 설명대로 설정할 것.
+
+![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/44f45d13-1d67-4bd2-bc49-aa3cdb9d23a5)
+
+# 연습 1 - 작업 6 - 8번
+* 작업 표시줄에서 Windows 터미널 아이콘을 선택합니다
+* 터미널 단축키  “Ctl + J”
+
+![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/2d5681be-db03-45e6-9ef8-62b93d9cb3be)
+
+
