@@ -1,1 +1,18 @@
-랩 06: OpenID 커넥트, MSAL 및 .NET SDK를 사용하여 인증
+# [랩 06: OpenID 커넥트, MSAL 및 .NET SDK를 사용하여 인증](https://github.com/MicrosoftLearning/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/blob/main/Instructions/Labs/AZ-204_lab_06.md)
+
+# 지시사항
+* 클라우드셀
+* 미국동부지역으로 생성
+* 향후 필요한 리소스 그룹은 이미 만들어져 있으니,, 리소스 그룹 만드는것은 모두 무시해도 좋음. 기존에 생성된 것 사용할것
+
+![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/88fb4b11-c6bf-44d6-b2cb-32785f4cd495)
+
+
+# 연습2 - 작업1 - 3번
+* “Azure Cosmos DB for NoSQL” 선택은 아래 그림.(영문명이랑 한글명이랑 상이)
+
+*** dotnet new mvc --auth SingleOrg --client-id 760f5a3a-a2b1-4a05-b5a1-edfbce2b95f8 --tenant-id bb7ed293-2674-4aef-a74a-dbf340a8ab33 --domain LODSPRODMSLEARNMCA.onmicrosoft.com
+
+
+![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/a1c0d79c-b936-48cb-8764-0a58b2980976)
+
