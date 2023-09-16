@@ -20,7 +20,7 @@
 
 
 # 연습2 - 작업2 - 8번
-* “aad_lab_user1”가 아니라, 자동 생성된 기존 계정(앞에서 확인한 계정을 쓸것)
+* 자동 생성된 기존 계정, 앞에서 확인한 계정을 쓸 것
 * 계정이랑 비밀번호를 잘 확인할 것.
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/d92b745f-e507-44b1-ad75-6f8b133940ac)
