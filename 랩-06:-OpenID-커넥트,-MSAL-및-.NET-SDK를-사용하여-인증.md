@@ -11,7 +11,7 @@
 # 연습2 - 작업1 - 3번
 * “Azure Cosmos DB for NoSQL” 선택은 아래 그림.(영문명이랑 한글명이랑 상이)
 
-*** dotnet new mvc --auth SingleOrg --client-id 760f5a3a-a2b1-4a05-b5a1-edfbce2b95f8 --tenant-id bb7ed293-2674-4aef-a74a-dbf340a8ab33 --domain LODSPRODMSLEARNMCA.onmicrosoft.com
+ dotnet new mvc --auth SingleOrg --client-id 760f5a3a-a2b1-4a05-b5a1-edfbce2b95f8 --tenant-id bb7ed293-2674-4aef-a74a-dbf340a8ab33 --domain LODSPRODMSLEARNMCA.onmicrosoft.com
 
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/a1c0d79c-b936-48cb-8764-0a58b2980976)
