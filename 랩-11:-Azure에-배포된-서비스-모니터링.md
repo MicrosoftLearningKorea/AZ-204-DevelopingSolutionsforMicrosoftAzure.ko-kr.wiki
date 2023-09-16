@@ -11,11 +11,3 @@
 
 # 연습2 - 작업2 - 27번 ~ 29번
 * 아래 그림 참고
-
-<span style="color:red">some **This is Red Bold.** text</span>
-
-+ some-text +
-- some-text -
-# some-text #
-* some-text *
-
