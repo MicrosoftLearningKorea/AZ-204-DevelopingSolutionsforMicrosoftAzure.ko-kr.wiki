@@ -11,6 +11,5 @@
 * 아래 둘 다 이미 등록되어 있음.(CDN은 등록권한없음.)
 * 기존에 등록된거 확인만.
 
-> az provider show --namespace Microsoft.CDN --query "registrationState“
-
+> az provider show --namespace Microsoft.CDN --query "registrationState“   
 > az provider register --namespace Microsoft.CDN
