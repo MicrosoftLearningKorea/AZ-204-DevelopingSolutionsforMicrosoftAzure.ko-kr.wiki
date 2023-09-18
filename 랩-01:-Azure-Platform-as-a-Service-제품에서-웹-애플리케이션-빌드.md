@@ -7,7 +7,8 @@
 ![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/2a5bfa4b-1ead-4def-8382-4d9e4ec559f8)
 
 # 연습1 - 작업3
-* 퍼블릭액세스 허용할것.
+* 프라이빗액세스설정이 비활성화 되어 있음.
+* 퍼블릭액세스 허용할 것.(그 아래 스샷 참고)
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/d4f08dc7-8e54-4631-922b-91a576f80ec3)
 
