@@ -6,6 +6,16 @@
 * 향후 필요한 리소스 그룹은 이미 만들어져 있으니,, 리소스 그룹 만드는것은 모두 무시해도 좋음. 기존에 생성된 것 사용할것
 ![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/2a5bfa4b-1ead-4def-8382-4d9e4ec559f8)
 
+# 연습1 - 작업3
+* 퍼블릭액세스 허용할것.
+
+![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/d4f08dc7-8e54-4631-922b-91a576f80ec3)
+
+![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/6f9bd4c5-ca9f-4538-9194-d7d3dd0d5b7e)
+
+
+
+
 # 연습 1 - 작업 4
 * 이미지 맞지 않음
 * 설명과 이미지의 일부가 일치하지 않음.
