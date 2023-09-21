@@ -7,16 +7,6 @@
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/88fb4b11-c6bf-44d6-b2cb-32785f4cd495)
 
-
-# 연습2 - 작업1 - 3번
-* “Azure Cosmos DB for NoSQL” 선택은 아래 그림.(영문명이랑 한글명이랑 상이)
-
-```
-dotnet new mvc --auth SingleOrg --client-id 760f5a3a-a2b1-4a05-b5a1-edfbce2b95f8 --tenant-id bb7ed293-2674-4aef-a74a-dbf340a8ab33 --domain LODSPRODMSLEARNMCA.onmicrosoft.com
-```
-
-![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/0d18d304-e637-48df-815e-b4f1b97d52f1)
-
 # 연습1 - 작업5 - 4번
 > 사용자계정을 만들지 말 것. 기존에 있는 계정 사용.
 
@@ -27,6 +17,16 @@ dotnet new mvc --auth SingleOrg --client-id 760f5a3a-a2b1-4a05-b5a1-edfbce2b95f8
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/d92b745f-e507-44b1-ad75-6f8b133940ac)
 
+
+
+# 연습2 - 작업1 - 3번
+* “Azure Cosmos DB for NoSQL” 선택은 아래 그림.(영문명이랑 한글명이랑 상이)
+
+```
+dotnet new mvc --auth SingleOrg --client-id 760f5a3a-a2b1-4a05-b5a1-edfbce2b95f8 --tenant-id bb7ed293-2674-4aef-a74a-dbf340a8ab33 --domain LODSPRODMSLEARNMCA.onmicrosoft.com
+```
+
+![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/0d18d304-e637-48df-815e-b4f1b97d52f1)
 
 
 
