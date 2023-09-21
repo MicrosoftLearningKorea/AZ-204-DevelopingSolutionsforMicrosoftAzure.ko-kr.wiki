@@ -17,11 +17,11 @@ dotnet new mvc --auth SingleOrg --client-id 760f5a3a-a2b1-4a05-b5a1-edfbce2b95f8
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/0d18d304-e637-48df-815e-b4f1b97d52f1)
 
-# 연습2 - 작업5 - 4번
+# 연습1 - 작업5 - 4번
 > 사용자계정을 만들지 말 것. 기존에 있는 계정 사용.
 
 
-# 연습2 - 작업2 - 8번
+# 연습1 - 작업2 - 8번
 * 자동 생성된 기존 계정, 앞에서 확인한 계정을 쓸 것
 * 계정이랑 비밀번호를 잘 확인할 것.
 
