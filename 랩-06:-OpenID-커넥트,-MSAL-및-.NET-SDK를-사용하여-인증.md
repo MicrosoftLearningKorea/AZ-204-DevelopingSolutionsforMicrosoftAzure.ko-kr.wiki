@@ -8,10 +8,7 @@
 ![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/88fb4b11-c6bf-44d6-b2cb-32785f4cd495)
 
 # 연습1 - 작업5 - 4번
-> 사용자계정을 만들지 말 것. 기존에 있는 계정 사용.
-
-
-# 연습1 - 작업2 - 8번
+* 사용자계정을 만들지 말 것. 기존에 있는 계정 사용.
 * 자동 생성된 기존 계정, 앞에서 확인한 계정을 쓸 것
 * 계정이랑 비밀번호를 잘 확인할 것.
 
