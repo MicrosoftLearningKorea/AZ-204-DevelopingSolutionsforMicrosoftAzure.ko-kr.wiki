@@ -8,4 +8,7 @@
 ![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/741de40f-cb3c-4c99-9a50-ff381e6034ad)
 
 # 연습1 - 작업4 - 2번
-* Event Grid 토픽  Event Grid 항목(topic)
+* Event Grid 토픽 --> Event Grid 항목(topic)
+
+![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/6dd6b540-0545-46c6-8d5e-3010cd3e5259)
+
