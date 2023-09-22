@@ -12,3 +12,18 @@
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/6dd6b540-0545-46c6-8d5e-3010cd3e5259)
 
+
+# 연습2 - 작업2 - 5번
+* 포탈에서 실패할 경우 아래 구문으로 구독 등록(적절히 수정할것)
+```
+myResourceGroup="PubSubEvents-lod34106389"
+myTopicName="hrtopicwaglcom"
+endpoint="https://eventviewerwaglcom.azurewebsites.net/api/updates"
+subId=$(az account show --subscription "" | jq -r '.id')
+
+az eventgrid event-subscription create \
+--source-resource-id "/subscriptions/$subId/resourceGroups/$myResourceGroup/providers/Microsoft.EventGrid/topics/$myTopicName" \
+--name basicsub \
+--endpoint $endpoint
+
+```
