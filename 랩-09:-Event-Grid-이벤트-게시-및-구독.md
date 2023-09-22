@@ -27,3 +27,8 @@ az eventgrid event-subscription create \
 --endpoint $endpoint
 
 ```
+
+# 연습2 - 작업4 - 4번
+
+![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/88b34cc5-bee6-40be-a1e7-731ee4296a3d)
+
