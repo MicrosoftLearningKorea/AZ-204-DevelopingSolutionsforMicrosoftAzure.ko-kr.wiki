@@ -6,12 +6,6 @@
 * 향후 필요한 리소스 그룹은 이미 만들어져 있으니,, 리소스 그룹 만드는것은 모두 무시해도 좋음. 기존에 생성된 것 사용할것
 ![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/2a5bfa4b-1ead-4def-8382-4d9e4ec559f8)
 
-# 연습1 - 작업3 - 6번
-* “호스팅”탭이 아니라 “스토리지”탭
-
-![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/d114a941-c2fc-4f24-9bc7-93c593ed8cf1)
-
-
 # 연습2 - 작업1 - 2번
 * 해당 경로에서 윈도우 터미널 실행
 
