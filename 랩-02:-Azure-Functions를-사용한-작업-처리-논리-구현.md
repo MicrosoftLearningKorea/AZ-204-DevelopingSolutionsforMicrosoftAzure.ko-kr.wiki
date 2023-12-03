@@ -18,14 +18,6 @@
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/4e30323f-c368-4f06-88dc-02a8de6c42b7)
 
-
-# 연습2 - 작업3 - 5번
-* 기존 Func실행한거는 실행한 체로 두고,,
-* 별도의 윈도우 터미널을 띄워서 작업진행
-
-![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/f2118764-00b5-45d9-b88b-1930b8d8e089)
-
-
 # 연습5 - 작업5 - 5번
 * 기존 Func실행한거는 실행한 체로 두고,,
 * 별도의 윈도우 터미널을 띄워서 작업진행
