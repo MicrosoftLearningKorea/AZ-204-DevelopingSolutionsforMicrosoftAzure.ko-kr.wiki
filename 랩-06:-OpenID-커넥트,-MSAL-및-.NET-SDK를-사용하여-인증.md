@@ -33,6 +33,10 @@ dotnet new mvc --auth SingleOrg --client-id 760f5a3a-a2b1-4a05-b5a1-edfbce2b95f8
 
 
 
+# 연습2 - 작업2 - 6번
+* 실행된 경로로 접속을 시도한다.
+![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/270d4393-af4b-47ff-85df-413311f9f27c)
+
 
 
 
