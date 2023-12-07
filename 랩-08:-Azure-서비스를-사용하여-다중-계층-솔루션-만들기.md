@@ -19,11 +19,6 @@
 ![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/7609de2c-d558-4b2e-b253-a7e04764680c)
 
 
-# 연습2 - 작업2 - 4번
-* 아래 그림 참고.
-![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/195b65f3-fd41-4d8d-a2ba-5165e147fc2c)
-
-
 # 연습2 - 작업2 - 5번
 * 아래 그림 참고
 
