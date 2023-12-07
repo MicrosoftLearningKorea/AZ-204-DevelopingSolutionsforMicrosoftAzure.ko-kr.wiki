@@ -8,8 +8,10 @@
 ![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/88fb4b11-c6bf-44d6-b2cb-32785f4cd495)
 
 # 연습1 - 작업4 - 2번
-
+* 아래 그림 참조
 ![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/3dbed2dd-54ca-4437-a209-ac9c7c451101)
+
+![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/dd65bc33-027a-455f-8538-ec5bddad4a96)
 
 
 # 연습1 - 작업5 - 4번
