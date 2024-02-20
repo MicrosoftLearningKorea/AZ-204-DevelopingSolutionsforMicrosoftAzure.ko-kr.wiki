@@ -1,14 +1,5 @@
 # [랩 02: Azure Functions를 사용한 작업 처리 논리 구현](https://github.com/MicrosoftLearning/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/blob/main/Instructions/Labs/AZ-204_lab_02.md)
 
-# 필수 사항
-* 실습 가상머신에 반드시 최신 닷네버전과 
-* Azure Function Core Tools(https://github.com/Azure/azure-functions-core-tools) 필히 설치하고 실습을 시작할 것.
-
-![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/ee7e6a9d-0e01-4c3f-9eb8-1fc56fe6ab3a)
-![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/afff0b84-65e9-4d7b-8f8a-be98efbdef41)
-
-
-
 # 지시사항
 * 클라우드셀
 * 미국동부지역으로 생성
