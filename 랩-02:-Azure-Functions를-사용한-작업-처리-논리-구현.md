@@ -64,7 +64,46 @@ namespace func
 * 또는 powershell말고 command창에서 실행할것
 ![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/c03cc462-6e45-4039-a25d-1239b272f24d)
 
+# 연습 4 -- 작업 2 - 5번
+* 소스코드 일부가 깨져 있음. 아래 코드 쓸것.
+```
+using System;
+using Microsoft.Azure.Functions.Worker;
+using Microsoft.Extensions.Logging;
 
+namespace func
+{
+    public class Recurring
+    {
+        private readonly ILogger _logger;
+
+        public Recurring(ILoggerFactory loggerFactory)
+        {
+            _logger = loggerFactory.CreateLogger<Recurring>();
+        }
+
+        [Function("Recurring")]
+        public void Run([TimerTrigger("0 */5 * * * *")] MyInfo myTimer)
+        {
+            _logger.LogInformation($"C# Timer trigger function executed at: {DateTime.Now}");
+            _logger.LogInformation($"Next timer schedule at: {myTimer.ScheduleStatus.Next}");
+        }
+    }
+
+    public class MyInfo
+    {
+        public MyScheduleStatus ScheduleStatus { get; set; }
+        public bool IsPastDue { get; set; }
+    }
+
+    public class MyScheduleStatus
+    {
+        public DateTime Last { get; set; }
+        public DateTime Next { get; set; }
+        public DateTime LastUpdated { get; set; }
+    }
+}
+```
 
 # 연습5 - 작업5 - 5번
 * 기존 Func실행한거는 실행한 체로 두고,,
