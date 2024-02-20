@@ -154,7 +154,7 @@ namespace func
 
 # 연습5 - 작업5 - 2번
 * func start --build  <-- 이거 실행시 아래와 같은 오류가 날때,
-* 연습5 - 작업5 - 5번  <-- 위에 실행시 오류나면 작업5는 통째로 스킵하고 연습 6으로 바로 넘어갈것. 
+* 연습5 - 작업5 - 5번  <-- 위에 실행시 오류나면 작업5는 스킵하고,, 연습 6도 배포는 되지만, 오류가 남. 거기까지 진행할것.
 ![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/27d29252-677e-4052-81b5-92264063a563)
 
 # 연습5 - 작업5 - 5번
