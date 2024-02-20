@@ -151,6 +151,13 @@ namespace func
 }
 ```
 
+# 연습5 - 작업5 - 2번
+* func start --build  <-- 이거 실행시 아래와 같은 오류가 날때,
+![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/27d29252-677e-4052-81b5-92264063a563)
+* 아래처럼,, 블라블라...
+
+
+
 
 # 연습5 - 작업5 - 5번
 * 기존 Func실행한거는 실행한 체로 두고,,
