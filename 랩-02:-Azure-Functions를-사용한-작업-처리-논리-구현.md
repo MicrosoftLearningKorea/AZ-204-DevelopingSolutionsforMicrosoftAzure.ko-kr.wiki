@@ -11,6 +11,11 @@
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/a51fc023-ac32-4b21-95e4-835b0f13afa3)
 
+# 연습2 - 작업1 - 3번
+```
+func init --worker-runtime dotnet --force
+```
+![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/d16abcd4-1f51-4a68-b716-e581eaf5dee4)
 
 
 # 연습2 - 작업2 - 5번,6번
