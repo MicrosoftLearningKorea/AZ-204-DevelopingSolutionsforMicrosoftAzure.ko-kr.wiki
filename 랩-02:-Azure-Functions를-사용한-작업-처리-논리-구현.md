@@ -70,8 +70,9 @@ namespace func
 * 또는 powershell말고 command창에서 실행할것
 ![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/c03cc462-6e45-4039-a25d-1239b272f24d)
 
-# 연습 4 -- 작업 2 - 5번
+# 연습 4 - 작업 2 - 5번
 * 소스코드 일부가 깨져 있음. 아래 코드 쓸것.
+* "Recurring.cs"
 ```
 using System;
 using Microsoft.Azure.Functions.Worker;
