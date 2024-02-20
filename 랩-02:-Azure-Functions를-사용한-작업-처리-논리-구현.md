@@ -18,6 +18,47 @@
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/4e30323f-c368-4f06-88dc-02a8de6c42b7)
 
+# 연습3 - 작업2 - 5번
+* 소스코드 일부가 깨져 있음. 아래 코드 쓸것.
+
+```
+using System.Net;
+using Microsoft.Azure.Functions.Worker;
+using Microsoft.Azure.Functions.Worker.Http;
+using Microsoft.Extensions.Logging;
+
+namespace func
+{
+    public class Echo
+    {
+        private readonly ILogger _logger;
+
+        public Echo(ILoggerFactory loggerFactory)
+        {
+            _logger = loggerFactory.CreateLogger<Echo>();
+        }
+
+        [Function("Echo")]
+        public HttpResponseData Run([HttpTrigger(AuthorizationLevel.Function, "get", "post")] HttpRequestData req)
+        {
+            _logger.LogInformation("C# HTTP trigger function processed a request.");
+
+            var response = req.CreateResponse(HttpStatusCode.OK);
+            response.Headers.Add("Content-Type", "text/plain; charset=utf-8");
+
+            StreamReader reader = new StreamReader(req.Body);
+            string requestBody = reader.ReadToEnd();
+            response.WriteString(requestBody);
+
+            return response;
+        }
+    }
+}
+```
+
+
+
+
 # 연습5 - 작업5 - 5번
 * 기존 Func실행한거는 실행한 체로 두고,,
 * 별도의 윈도우 터미널을 띄워서 작업진행
