@@ -56,10 +56,14 @@ namespace func
 }
 ```
 
-# 연습3 - 작업3 - 5번
+# 연습3 - 작업3 - 5번이후에 curl 커맨드
 * visual studio code에서 powershell 하나 더 열기
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/27d62cbb-9001-4892-a918-b7429479ae0d)
+
+* 또는 powershell말고 command창에서 실행할것
+![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/c03cc462-6e45-4039-a25d-1239b272f24d)
+
 
 
 # 연습5 - 작업5 - 5번
