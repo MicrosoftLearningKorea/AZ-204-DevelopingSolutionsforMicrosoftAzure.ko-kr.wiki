@@ -12,6 +12,7 @@
 ![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/a51fc023-ac32-4b21-95e4-835b0f13afa3)
 
 # 연습2 - 작업1 - 3번
+* 버전 표기 제거하기
 ```
 func init --worker-runtime dotnet --force
 ```
