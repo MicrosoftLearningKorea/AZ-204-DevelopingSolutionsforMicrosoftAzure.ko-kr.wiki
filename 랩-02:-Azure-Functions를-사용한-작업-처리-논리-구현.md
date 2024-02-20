@@ -105,6 +105,15 @@ namespace func
 }
 ```
 
+
+
+# 연습 4 -- 작업 2 - 6번
+* 샘플 코드가 애매한 아름 그림 참고
+* "0 */2 * * * *"
+
+![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/ca1d2f56-1171-498d-a129-e453d657b6c5)
+
+
 # 연습5 - 작업5 - 5번
 * 기존 Func실행한거는 실행한 체로 두고,,
 * 별도의 윈도우 터미널을 띄워서 작업진행
