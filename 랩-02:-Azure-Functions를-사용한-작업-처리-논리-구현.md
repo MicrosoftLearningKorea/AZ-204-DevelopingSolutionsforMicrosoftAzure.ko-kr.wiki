@@ -5,6 +5,7 @@
 * Azure Function Core Tools(https://github.com/Azure/azure-functions-core-tools) 필히 설치하고 실습을 시작할 것.
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/ee7e6a9d-0e01-4c3f-9eb8-1fc56fe6ab3a)
+![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/afff0b84-65e9-4d7b-8f8a-be98efbdef41)
 
 
 
