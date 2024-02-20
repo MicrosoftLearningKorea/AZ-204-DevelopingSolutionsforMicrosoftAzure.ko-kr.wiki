@@ -116,6 +116,7 @@ namespace func
 
 # 연습5 - 작업3 - 5번
 * 소스코드 일부가 깨져 있음. 아래 코드 쓸것.
+* "GetSettingInfo.cs"
 ```
 using System.Net;
 using Microsoft.Azure.Functions.Worker;
