@@ -154,7 +154,11 @@ namespace func
 # 연습5 - 작업5 - 2번
 * func start --build  <-- 이거 실행시 아래와 같은 오류가 날때,
 ![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/27d29252-677e-4052-81b5-92264063a563)
-* 아래처럼,, 블라블라...
+
+* 최신 Azure Function Core Tools을 설치한다.
+* <a href="https://learn.microsoft.com/en-us/azure/azure-functions/functions-run-local?tabs=windows%2Cisolated-process%2Cnode-v4%2Cpython-v2%2Chttp-trigger%2Ccontainer-apps&amp;pivots=programming-language-csharp">Develop Azure Functions locally using Core Tools | Microsoft Learn</a>
+![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/98051f6f-425b-454d-aa67-f4bb2944c275)
+
 
 
 
