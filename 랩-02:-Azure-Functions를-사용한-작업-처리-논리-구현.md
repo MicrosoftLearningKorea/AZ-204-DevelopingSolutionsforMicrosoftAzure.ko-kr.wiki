@@ -158,7 +158,7 @@ namespace func
 
 # 연습5 - 작업4 - 3번
 * 아래 패키지 버전을 4.4.0 으로 설치할것.
-![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/39cdba53-7de8-4223-8544-c45f9f003ac0)
+![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/abbe8ed8-b993-4b68-9871-815039fcc960)
 
 # 연습5 - 작업5 - 5번
 * 바로위에 문제 해결이 되었다면 아래 확인
