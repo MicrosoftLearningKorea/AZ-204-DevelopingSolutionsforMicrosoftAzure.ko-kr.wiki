@@ -154,8 +154,11 @@ namespace func
 
 # 연습5 - 작업5 - 2번
 * func start --build  <-- 이거 실행시 아래와 같은 오류가 날때,
-* 연습5 - 작업5 - 5번  <-- 위에 실행시 오류나면 작업5는 스킵하고,, 연습 6도 배포는 되지만, 오류가 남. 거기까지 진행할것.
 ![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/27d29252-677e-4052-81b5-92264063a563)
+
+# 연습5 - 작업4 - 3번
+* 아래 패키지 버전을 4.4.0 으로 설치할것.
+![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/39cdba53-7de8-4223-8544-c45f9f003ac0)
 
 # 연습5 - 작업5 - 5번
 * 바로위에 문제 해결이 되었다면 아래 확인
