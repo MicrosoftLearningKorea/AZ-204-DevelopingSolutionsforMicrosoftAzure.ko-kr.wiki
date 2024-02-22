@@ -75,7 +75,9 @@
 
 
 
+# 연습2 - 작업4 - 2번
+* 아래 그림 참고
 
-
+![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/9cf5e93a-cfc1-4c22-9cfe-ead1f00c03f7)
 
 
