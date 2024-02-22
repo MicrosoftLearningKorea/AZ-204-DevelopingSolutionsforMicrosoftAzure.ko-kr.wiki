@@ -83,11 +83,7 @@
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/c355f72b-07bb-4e76-92bc-8d17615593ee)
 
-* 6번
-
 ![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/ae5cb87b-22c4-43d6-912d-ceeeb3477508)
-
-* 9번
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/eaf3fea3-d24c-456c-a612-313210b65aba)
 
