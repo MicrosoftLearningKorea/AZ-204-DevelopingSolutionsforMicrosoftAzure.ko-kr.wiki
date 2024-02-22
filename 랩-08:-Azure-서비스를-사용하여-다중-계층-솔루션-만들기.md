@@ -70,8 +70,7 @@
 # 연습2 - 작업3 - 15번
 * 아래 그림 참고
 
-![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/22739d94-42dc-4b59-83da-1548f96b7358)
-
+![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/ac05ab7a-da6a-4d54-a5fa-68de8f6aef7a)
 
 
 
